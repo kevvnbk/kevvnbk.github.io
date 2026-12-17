@@ -62,7 +62,7 @@ h3 { font-size: 1.15rem; }
 .site-nav a { color: var(--muted); font-size: 0.95rem; }
 .site-nav a:hover { color: var(--text); text-decoration: none; }
 
-.theme-toggle, .nav-toggle {
+.theme-toggle, .nav-toggle, .lang-toggle {
   background: none;
   border: 1px solid var(--border);
   color: var(--text);
@@ -72,6 +72,11 @@ h3 { font-size: 1.15rem; }
   cursor: pointer;
 }
 .nav-toggle { display: none; }
+.lang-toggle { font-size: 0.85rem; padding: 0.3rem 0.7rem; }
+.theme-toggle:hover, .lang-toggle:hover { border-color: var(--accent); }
+
+/* Korean reads better without mid-word breaks */
+:lang(ko) body { word-break: keep-all; }
 
 /* ---------- Layout ---------- */
 main { max-width: var(--max-width); margin: 0 auto; padding: 0 1.25rem; }

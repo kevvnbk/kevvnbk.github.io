@@ -13,7 +13,7 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="logo" href="#home">Minyoung (Kevin) Baek</a>
+      <a class="logo" href="#home" data-i18n="logo">Minyoung (Kevin) Baek</a>
       <button
         class="nav-toggle"
         aria-label="Toggle navigation"
@@ -22,11 +22,12 @@
         ☰
       </button>
       <nav class="site-nav" id="site-nav">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#research" data-i18n="nav.research">Research</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <button class="lang-toggle" type="button" lang="ko">한국어</button>
         <button class="theme-toggle" aria-label="Toggle dark mode">◐</button>
       </nav>
     </header>
@@ -34,20 +35,23 @@
     <main>
       <!-- HERO -->
       <section id="home" class="hero">
-        <p class="eyebrow">Hello, I'm</p>
-        <h1>Minyoung (Kevin) Baek</h1>
-        <p class="tagline">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Hello, I'm</p>
+        <h1 data-i18n="hero.name">Minyoung (Kevin) Baek</h1>
+        <p class="tagline" data-i18n="hero.tagline">
           Undergraduate at Korea University studying how AI and online platforms
           shape what people believe and trust, and how communities can
           collectively govern the systems that mediate their lives.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#research">View my research</a>
+          <a class="btn btn-primary" href="#research" data-i18n="hero.cta"
+            >View my research</a
+          >
           <a
             class="btn"
             href="assets/docs/Minyoung_Baek_Resume.pdf"
             target="_blank"
             rel="noopener"
+            data-i18n="hero.resume"
             >Resume</a
           >
         </div>
@@ -55,26 +59,27 @@
 
       <!-- ABOUT -->
       <section id="about" class="section">
-        <h2>About</h2>
+        <h2 data-i18n="about.title">About</h2>
         <div class="about-grid">
           <img
             class="avatar"
             src="assets/images/profile_photo.png"
             alt="Photo of Minyoung (Kevin) Baek"
+            data-i18n-alt="about.photoAlt"
             onerror="this.style.display = 'none'"
           />
           <div>
-            <p>
+            <p data-i18n="about.p1">
               I'm a double major in Business Administration and Computer Science
               at Korea University (GPA 4.25/4.5). I'm currently a research
               assistant at the University of Washington's Social Futures Lab.
             </p>
-            <p>
+            <p data-i18n="about.p2">
               I study how AI and online platforms affect public discourse, and
               how these systems might better support informed reasoning and
               cooperation across sociopolitical divides.
             </p>
-            <p>
+            <p data-i18n="about.p3">
               Going forward, I want to use LLMs to identify recurring frames and
               network models to trace how they circulate, and LLM agent
               simulations to explore whether AI-generated content changes how
@@ -82,13 +87,13 @@
               evidence into policy research on misinformation, polarization, and
               responsible AI adoption.
             </p>
-            <h3>Research Interests</h3>
+            <h3 data-i18n="about.interests">Research Interests</h3>
             <ul class="skills">
-              <li>Computational Social Science</li>
-              <li>AI &amp; Public Discourse</li>
-              <li>Framing &amp; Polarization</li>
-              <li>Community Governance</li>
-              <li>Trustworthy LLMs</li>
+              <li data-i18n="about.i1">Computational Social Science</li>
+              <li data-i18n="about.i2">AI &amp; Public Discourse</li>
+              <li data-i18n="about.i3">Framing &amp; Polarization</li>
+              <li data-i18n="about.i4">Community Governance</li>
+              <li data-i18n="about.i5">Trustworthy LLMs</li>
             </ul>
             <!-- <div class="skill-groups">
               <div>
@@ -137,27 +142,29 @@
 
       <!-- RESEARCH -->
       <section id="research" class="section">
-        <h2>Research Experience</h2>
+        <h2 data-i18n="research.title">Research Experience</h2>
         <ol class="timeline">
           <li>
-            <span class="when">May 2026 – Present · Seattle, WA</span>
-            <h3>Supporting Community Governance Design</h3>
-            <p class="where">
+            <span class="when" data-i18n="r1.when"
+              >May 2026 – Present · Seattle, WA</span
+            >
+            <h3 data-i18n="r1.title">Supporting Community Governance Design</h3>
+            <p class="where" data-i18n="r1.where">
               Undergraduate Research Assistant · Social Futures Lab, University
               of Washington
             </p>
-            <p>
+            <p data-i18n="r1.desc">
               Building a system that helps online communities explore governance
               choices, compare alternatives, and check whether a proposed policy
               reflects their intentions.
             </p>
             <ul>
-              <li>
+              <li data-i18n="r1.b1">
                 Designed a generative UI authoring agent that guides non-expert
                 users through writing community governance policies, the first
                 stage of a multi-stage feedback framework.
               </li>
-              <li>
+              <li data-i18n="r1.b2">
                 Built an integration layer that runs community-authored policies
                 through PolicyKit as live, platform-agnostic community bots, and
                 designed an event-driven runtime that fixes state-persistence
@@ -166,28 +173,32 @@
             </ul>
           </li>
           <li>
-            <span class="when">Jan 2025 – Feb 2026 · Seoul, South Korea</span>
-            <h3>Calibrating LLM Reliance on Retrieved Information</h3>
-            <p class="where">
+            <span class="when" data-i18n="r2.when"
+              >Jan 2025 – Feb 2026 · Seoul, South Korea</span
+            >
+            <h3 data-i18n="r2.title">
+              Calibrating LLM Reliance on Retrieved Information
+            </h3>
+            <p class="where" data-i18n="r2.where">
               Undergraduate Research Assistant · Trustworthy AI Lab (TAIL),
               Korea University
             </p>
-            <p>
+            <p data-i18n="r2.desc">
               Investigated when a large language model should rely on retrieved
               information rather than its internal knowledge.
             </p>
             <ul>
-              <li>
+              <li data-i18n="r2.b1">
                 Proposed a steering-vector mechanism that uses confidence scores
                 to guide the model toward retrieved context or internal
                 knowledge, improving accuracy by 4 percentage points.
               </li>
-              <li>
+              <li data-i18n="r2.b2">
                 Surveyed RAG architectures for domain-specific settings,
                 comparing pipeline designs and fine-tuning strategies across
                 recent literature.
               </li>
-              <li>
+              <li data-i18n="r2.b3">
                 Replicated experiments from prior work on domain-specific
                 fine-tuning for RAG for benchmarking and method development.
               </li>
@@ -198,15 +209,37 @@
 
       <!-- PROJECTS -->
       <section id="projects" class="section">
-        <h2>Projects</h2>
+        <h2 data-i18n="projects.title">Projects</h2>
         <div class="cards">
           <article class="card">
             <p class="card-meta">
-              <span class="when">Sep 2025</span>
-              <span class="award">Top 5 nationally</span>
+              <span class="when" data-i18n="p.aiku.when">Nov 2025</span>
+              <span class="award" data-i18n="p.aiku.award">1st Place</span>
             </p>
-            <h3>2025 Samsung AI Challenge</h3>
-            <p>
+            <h3 data-i18n="p.aiku.title">AIKUThon: Video Summarization</h3>
+            <p data-i18n="p.aiku.desc">
+              Predicted frame-level importance scores for long-form video
+              summarization. Raised Spearman's ρ from 0.200 to 0.214 using
+              global-local attention with positional encoding, pairwise and
+              hard-negative rank losses, K-fold ensembling, and diffusion-based
+              summarization modeling.
+            </p>
+            <p class="tags">
+              <span>Vision Transformers</span><span>Diffusion Models</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <p class="card-meta">
+              <span class="when" data-i18n="p.samsung.when">Sep 2025</span>
+              <span class="award" data-i18n="p.samsung.award"
+                >Top 5 nationally</span
+              >
+            </p>
+            <h3 data-i18n="p.samsung.title">
+              2025 Samsung AI Challenge: SMoE Expert Pruning
+            </h3>
+            <p data-i18n="p.samsung.desc">
               Proposed expert pruning and merging strategies for sparse
               mixture-of-experts models. Using expert-usage logs collected at
               inference, cut total experts from 128 to 112 and active experts
@@ -221,29 +254,33 @@
 
           <article class="card">
             <p class="card-meta">
-              <span class="when">Nov 2025</span>
-              <span class="award">1st Place</span>
+              <span class="when" data-i18n="p.wear.when">2025</span>
+              <span class="award" data-i18n="p.wear.award">Deployed</span>
             </p>
-            <h3>AIKUThon: Video Summarization</h3>
-            <p>
-              Predicted frame-level importance scores for long-form video
-              summarization. Raised Spearman's ρ from 0.200 to 0.214 using
-              global-local attention with positional encoding, pairwise and
-              hard-negative rank losses, K-fold ensembling, and diffusion-based
-              summarization modeling.
+            <h3 data-i18n="p.wear.title">
+              WearForecast: Weather-Based Outfit Recommendations
+            </h3>
+            <p data-i18n="p.wear.desc">
+              A GDG on Campus KU team service that recommends an outfit for the
+              day's weather and shows similar outfit photos. I owned the AI
+              server end to end: built about 4,000 image–caption pairs with
+              Gemini, fine-tuned CLIP (ViT-B/32) for the Korean fashion domain,
+              matched outfits through similarity search in Supabase, and
+              deployed the API with FastAPI and Docker.
             </p>
             <p class="tags">
-              <span>Vision Transformers</span><span>Diffusion Models</span>
+              <span>CLIP</span><span>Gemini API</span><span>FastAPI</span
+              ><span>Supabase</span><span>Docker</span>
             </p>
           </article>
 
           <article class="card">
             <p class="card-meta">
-              <span class="when">Dec 2024</span>
-              <span class="award">Grand Prize</span>
+              <span class="when" data-i18n="p.real.when">Dec 2024</span>
+              <span class="award" data-i18n="p.real.award">Grand Prize</span>
             </p>
-            <h3>RE:ALThon: Pronunciation Feedback</h3>
-            <p>
+            <h3 data-i18n="p.real.title">RE:ALThon: Pronunciation Feedback</h3>
+            <p data-i18n="p.real.desc">
               Built a pronunciation feedback model that analyzes speech and
               returns corrected text along with lip-synced video showing the
               correct pronunciation. Won the GDGoC KU×SKKU×SU hackathon.
@@ -257,21 +294,27 @@
 
       <!-- EDUCATION -->
       <section id="education" class="section">
-        <h2>Education</h2>
+        <h2 data-i18n="education.title">Education</h2>
         <ol class="timeline">
           <li>
-            <span class="when"
+            <span class="when" data-i18n="e1.when"
               >Mar 2020 – Feb 2027 (Expected) · Seoul, South Korea</span
             >
-            <h3>B.B.A. Business Administration; B.S. Computer Science</h3>
-            <p class="where">Korea University</p>
-            <p>GPA 4.25/4.5. Dean's Award for a 4.5/4.5 GPA in Fall 2021.</p>
+            <h3 data-i18n="e1.title">
+              B.B.A. Business Administration; B.S. Computer Science
+            </h3>
+            <p class="where" data-i18n="e1.where">Korea University</p>
+            <p data-i18n="e1.desc">
+              GPA 4.25/4.5. Dean's Award for a 4.5/4.5 GPA in Fall 2021.
+            </p>
           </li>
           <li>
-            <span class="when">Mar 2026 – Jun 2026 · Seattle, WA</span>
-            <h3>Exchange Student (Spring Quarter)</h3>
-            <p class="where">University of Washington</p>
-            <p>
+            <span class="when" data-i18n="e2.when"
+              >Mar 2026 – Jun 2026 · Seattle, WA</span
+            >
+            <h3 data-i18n="e2.title">Exchange Student (Spring Quarter)</h3>
+            <p class="where" data-i18n="e2.where">University of Washington</p>
+            <p data-i18n="e2.desc">
               Funded by the Korea-U.S. Student Exchange Program High-Tech
               Industry Scholarship ($9,000 from the South Korean government).
               Coursework in political science on misinformation and
@@ -285,8 +328,10 @@
 
       <!-- CONTACT -->
       <section id="contact" class="section">
-        <h2>Contact</h2>
-        <p>Interested in working together or just want to say hi? Reach out:</p>
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.intro">
+          Interested in working together or just want to say hi? Reach out:
+        </p>
         <ul class="contact-list">
           <li>
             <a href="mailto:kevinbaek01@gmail.com">kevinbaek01@gmail.com</a>
@@ -309,12 +354,13 @@
     </main>
 
     <footer class="site-footer">
-      <p>
-        © <span id="year"></span> Minyoung Baek. Built with HTML, CSS &amp; JS,
-        hosted on GitHub Pages.
+      <p data-i18n="footer">
+        © <span class="year"></span> Minyoung Baek. Built with HTML, CSS &amp;
+        JS, hosted on GitHub Pages.
       </p>
     </footer>
 
+    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>
