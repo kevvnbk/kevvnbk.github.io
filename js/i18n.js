@@ -1,26 +1,34 @@
 // Korean translations. English lives in index.html; each key matches a
-// data-i18n (innerHTML) or data-i18n-alt (alt text) attribute there.
+// data-i18n (innerHTML), data-i18n-alt (alt text) or data-i18n-aria
+// (aria-label) attribute there.
 window.I18N_KO = {
   'meta.title': '백민영 (Kevin) | 포트폴리오',
   'meta.description':
-    '백민영: AI와 온라인 플랫폼이 공론장에 미치는 영향과, 커뮤니티가 이러한 시스템을 스스로 운영하는 방법을 연구하는 고려대학교 학부생입니다.',
+    '백민영: 신뢰할 수 있는 AI를 만들고 실제 사회에 적용하는 일에 관심을 둔 고려대학교 경영학·컴퓨터학 전공 AI/ML 연구자입니다.',
 
-  logo: '백민영 (Kevin)',
+  skip: '본문으로 건너뛰기',
+  photoAlt: '백민영 사진',
+  brand: '백민영',
+  name: '백민영',
+  'hero.line': 'AI/ML 연구자이자 엔지니어입니다.',
+  'hero.text':
+    '고려대학교에서 경영학과 컴퓨터학을 전공하며 AI/ML 모델을 연구하고 개발합니다. 특히 AI를 신뢰할 수 있는 방식으로 만들고 실제 사회에 적용하는 문제에 관심이 있습니다.',
+  'hero.cta': '프로젝트 보기',
+  resume: '이력서',
+
+  'nav.label': '섹션',
   'nav.about': '소개',
   'nav.research': '연구',
   'nav.projects': '프로젝트',
+  'nav.skills': '기술',
   'nav.education': '학력',
   'nav.contact': '연락처',
 
-  'hero.eyebrow': '안녕하세요,',
-  'hero.name': '백민영입니다',
-  'hero.tagline':
-    'AI와 온라인 플랫폼이 사람들의 믿음과 신뢰에 어떤 영향을 미치는지, 그리고 커뮤니티가 자신들의 삶을 매개하는 시스템을 어떻게 함께 운영할 수 있는지 연구하는 고려대학교 학부생입니다.',
-  'hero.cta': '연구 보기',
-  'hero.resume': '이력서',
+  theme: '화면 테마 전환',
+  menu: '메뉴 열기',
+  'social.email': '이메일',
 
   'about.title': '소개',
-  'about.photoAlt': '백민영 사진',
   'about.p1':
     '고려대학교에서 경영학과 컴퓨터학을 복수전공하고 있습니다(GPA 4.25/4.5). 현재 워싱턴대학교 Social Futures Lab에서 학부연구생으로 활동하고 있습니다.',
   'about.p2':
@@ -35,7 +43,9 @@ window.I18N_KO = {
   'about.i5': '신뢰할 수 있는 LLM',
 
   'research.title': '연구 경험',
-  'r1.when': '2026.05 – 현재 · 미국 시애틀',
+  'r1.tab': '워싱턴대 Social Futures Lab',
+  'r1.when': '2026.05 – 현재',
+  'r1.place': '미국 시애틀',
   'r1.title': '커뮤니티 거버넌스 설계 지원',
   'r1.where': '학부연구생 · 워싱턴대학교 Social Futures Lab',
   'r1.desc':
@@ -44,7 +54,10 @@ window.I18N_KO = {
     '비전문가가 커뮤니티 거버넌스 정책을 직접 작성하도록 안내하는 생성형 UI 기반 정책 작성 에이전트를 설계했습니다. 이는 다단계 피드백 프레임워크의 첫 단계입니다.',
   'r1.b2':
     '커뮤니티가 작성한 정책을 PolicyKit에서 플랫폼 독립적인 커뮤니티 봇으로 실행하는 통합 계층을 구축하고, 정책 실행의 상태 유지·동시성 결함을 해결하는 이벤트 기반 런타임을 설계했습니다.',
-  'r2.when': '2025.01 – 2026.02 · 서울',
+  'r2.tab': '고려대 TAIL',
+  'r2.when': '2025.01 – 2026.02',
+  'r2.place': '서울',
+  'r2.result': '정확도 +4%p',
   'r2.title': '검색 정보에 대한 LLM 의존도 보정',
   'r2.where': '학부연구생 · 고려대학교 Trustworthy AI Lab(TAIL)',
   'r2.desc':
@@ -78,20 +91,31 @@ window.I18N_KO = {
   'p.real.desc':
     '음성을 분석해 교정된 텍스트와 올바른 발음을 보여 주는 립싱크 영상을 생성하는 발음 피드백 모델을 만들었습니다. GDGoC KU×SKKU×SU 해커톤에서 대상을 받았습니다.',
 
+  'skills.title': '기술',
+  'skills.prog': '프로그래밍 언어',
+  'skills.fw': '프레임워크·라이브러리',
+  'skills.tools': '도구',
+  'skills.lang': '언어',
+  'skills.langList': '한국어 (모국어), 영어 (Bilingual), 중국어 (능숙)',
+
   'education.title': '학력',
-  'e1.when': '2020.03 – 2027.02 (졸업 예정) · 서울',
+  'e1.when': '2020.03 – 2027.02',
+  'e1.place': '졸업 예정 · 서울',
   'e1.title': '경영학과 · 컴퓨터학과 복수전공',
   'e1.where': '고려대학교',
   'e1.desc': "GPA 4.25/4.5. 2021년 2학기 4.5/4.5 학점으로 Dean's Award 수상.",
-  'e2.when': '2026.03 – 2026.06 · 미국 시애틀',
+  'e2.when': '2026.03 – 2026.06',
+  'e2.place': '미국 시애틀',
   'e2.title': '교환학생 (봄 쿼터)',
   'e2.where': '워싱턴대학교',
   'e2.desc':
     '한국 정부의 한미 첨단산업 교환학생 장학금($9,000)을 지원받았습니다. 정치학 수업에서 허위정보와 양극화를 다뤘고, 최저임금 논쟁의 방법론적 불확실성이 동기화된 추론(motivated reasoning)의 여지를 남긴다는 논문을 썼습니다.',
 
-  'contact.title': '연락처',
+  'contact.title': '연락하기',
+  'contact.email': '이메일',
+  'contact.pdf': 'PDF',
   'contact.intro':
-    '함께 일하고 싶으시거나 인사를 나누고 싶으시면 편하게 연락 주세요:',
+    '함께 일하고 싶으시거나 인사를 나누고 싶으시면 편하게 연락 주세요.',
 
   footer:
     '© <span class="year"></span> 백민영. HTML, CSS, JS로 만들고 GitHub Pages에서 호스팅합니다.',

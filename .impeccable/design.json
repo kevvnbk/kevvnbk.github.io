@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T06:41:54.213115+00:00",
+  "title": "Design System: Minyoung (Kevin) Baek",
+  "extensions": {
+    "colorMeta": {
+      "signal-blue": {
+        "role": "primary",
+        "displayName": "Signal Blue",
+        "tonalRamp": [
+          "oklch(15% 0.107 262)",
+          "oklch(25% 0.128 262)",
+          "oklch(35% 0.149 262)",
+          "oklch(45% 0.169 262)",
+          "oklch(58% 0.184 262)",
+          "oklch(70% 0.159 262)",
+          "oklch(82% 0.134 262)",
+          "oklch(95% 0.107 262)"
+        ]
+      },
+      "signal-blue-deep": {
+        "role": "primary",
+        "displayName": "Signal Blue Deep",
+        "tonalRamp": [
+          "oklch(15% 0.107 262)",
+          "oklch(25% 0.128 262)",
+          "oklch(35% 0.149 262)",
+          "oklch(45% 0.169 262)",
+          "oklch(58% 0.184 262)",
+          "oklch(70% 0.159 262)",
+          "oklch(82% 0.134 262)",
+          "oklch(95% 0.107 262)"
+        ]
+      },
+      "night-blue": {
+        "role": "primary",
+        "displayName": "Night Blue",
+        "tonalRamp": [
+          "oklch(15% 0.107 262)",
+          "oklch(25% 0.128 262)",
+          "oklch(35% 0.149 262)",
+          "oklch(45% 0.169 262)",
+          "oklch(58% 0.184 262)",
+          "oklch(70% 0.159 262)",
+          "oklch(82% 0.134 262)",
+          "oklch(95% 0.107 262)"
+        ]
+      },
+      "night-blue-light": {
+        "role": "primary",
+        "displayName": "Night Blue Light",
+        "tonalRamp": [
+          "oklch(15% 0.107 262)",
+          "oklch(25% 0.128 262)",
+          "oklch(35% 0.149 262)",
+          "oklch(45% 0.169 262)",
+          "oklch(58% 0.184 262)",
+          "oklch(70% 0.159 262)",
+          "oklch(82% 0.134 262)",
+          "oklch(95% 0.107 262)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "night-paper": {
+        "role": "neutral",
+        "displayName": "Night Paper",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "night-surface": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "night-text": {
+        "role": "neutral",
+        "displayName": "Night Text",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "night-muted": {
+        "role": "neutral",
+        "displayName": "Night Muted",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "night-hairline": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      },
+      "night-hairline-strong": {
+        "role": "neutral",
+        "displayName": "Night Hairline Strong",
+        "tonalRamp": [
+          "oklch(15% 0.008 260)",
+          "oklch(25% 0.01 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(45% 0.013 260)",
+          "oklch(58% 0.015 260)",
+          "oklch(70% 0.013 260)",
+          "oklch(82% 0.011 260)",
+          "oklch(95% 0.008 260)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the front page only."
+      },
+      "display-statement": {
+        "displayName": "Display Statement",
+        "purpose": "The single muted statement line under the name."
+      },
+      "headline-close": {
+        "displayName": "Headline Close",
+        "purpose": "Contact close title."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles with trailing hairline rule."
+      },
+      "title-lg": {
+        "displayName": "Title Large",
+        "purpose": "Research panel heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project card heading."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Education entry heading."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Front-page paragraph."
+      },
+      "lead-sm": {
+        "displayName": "Lead Small",
+        "purpose": "Contact lead."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, max 38rem."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Buttons, card descriptions, subheads, skill labels."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links, tabs, metadata, chips, result rows, figures."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Language switch options, footer."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "Tag chips only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 10px 30px -12px rgba(17, 24, 39, 0.18), 0 2px 6px -2px rgba(17, 24, 39, 0.06)",
+        "purpose": "Hovered project card and open mobile menu (light)."
+      },
+      {
+        "name": "lift-night",
+        "value": "0 10px 30px -12px rgba(0, 0, 0, 0.6), 0 2px 6px -2px rgba(0, 0, 0, 0.4)",
+        "purpose": "Same roles in dark mode."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All movement: bar hide/show 0.45s, tab indicator 0.4s, card lift 0.35s, button rise 0.25s, language fill 0.3s, view-transition cross-fade 0.32s."
+      },
+      {
+        "name": "color-fade",
+        "value": "0.15s–0.2s ease",
+        "purpose": "Color and border-color hover changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "All transitions and animations collapse under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "420px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "cards",
+        "value": "700px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "nav",
+        "value": "900px"
+      },
+      {
+        "name": "rail",
+        "value": "1200px"
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px",
+      "purpose": "Every focusable element."
+    },
+    "topBar": {
+      "value": "background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: saturate(1.4) blur(12px)",
+      "purpose": "Fixed translucent bar; hides on scroll down past 120px."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink pill; fills blue on hover. Main front-page action.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">See my research</a>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-btn{display:inline-flex;align-items:center;justify-content:center;padding:0.7rem 1.35rem;border-radius:999px;border:1px solid transparent;font-size:0.9375rem;font-weight:600;line-height:1.4;text-decoration:none;transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .25s var(--ease-out);} .ds-btn:hover{transform:translateY(-1px);} .ds-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;} .ds-btn-primary{background:var(--ink);color:var(--bg);} .ds-btn-primary:hover{background:var(--accent);color:#fff;}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Hairline-strong pill; border turns ink on hover. Résumé.",
+      "html": "<a class=\"ds-btn ds-btn-outline\" href=\"#\">Résumé</a>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-btn{display:inline-flex;align-items:center;padding:0.7rem 1.35rem;border-radius:999px;border:1px solid var(--border-strong);color:var(--ink);font-size:0.9375rem;font-weight:600;line-height:1.4;text-decoration:none;transition:border-color .2s ease,transform .25s var(--ease-out);} .ds-btn-outline:hover{border-color:var(--ink);transform:translateY(-1px);} .ds-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "2.25rem hairline circle for theme and menu toggles.",
+      "html": "<button class=\"ds-icon-btn\" aria-label=\"Switch color theme\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41\"/></svg></button>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-icon-btn{display:grid;place-items:center;width:2.25rem;height:2.25rem;border:1px solid var(--border);border-radius:50%;background:var(--bg);color:var(--muted);cursor:pointer;transition:color .15s ease,border-color .15s ease;} .ds-icon-btn:hover{color:var(--ink);border-color:var(--border-strong);} .ds-icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}"
+    },
+    {
+      "name": "Language Switch",
+      "kind": "custom",
+      "refersTo": "lang-option",
+      "description": "Two-option segmented pill; active option filled ink, no sliding thumb.",
+      "html": "<div class=\"ds-lang\" role=\"group\" aria-label=\"Language\"><button aria-pressed=\"true\">EN</button><button aria-pressed=\"false\" lang=\"ko\">한국어</button></div>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-lang{display:inline-flex;padding:3px;border:1px solid var(--border);border-radius:999px;background:var(--bg);} .ds-lang button{padding:0.3rem 0.75rem;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:0.8125rem;font-weight:600;line-height:1.4;cursor:pointer;transition:background-color .3s var(--ease-out),color .2s ease;} .ds-lang button:hover{color:var(--ink);} .ds-lang button[aria-pressed=\"true\"]{background:var(--ink);color:var(--bg);cursor:default;} .ds-lang button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}"
+    },
+    {
+      "name": "Research Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Vertical WAI-ARIA tab list on a hairline with a sliding 2px blue indicator.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" style=\"--i:0\"><button role=\"tab\" aria-selected=\"true\">UW Social Futures Lab</button><button role=\"tab\" aria-selected=\"false\">Korea University TAIL</button><span class=\"ds-ind\"></span></div>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-tabs{position:relative;display:grid;width:13.5rem;border-left:1px solid var(--border);} .ds-tabs [role=tab]{height:3rem;padding:0 1.25rem;border:0;border-radius:0 8px 8px 0;background:none;color:var(--muted);font:inherit;font-size:0.875rem;font-weight:600;text-align:left;cursor:pointer;transition:color .15s ease,background-color .15s ease;} .ds-tabs [role=tab]:hover{color:var(--ink);background:var(--surface);} .ds-tabs [aria-selected=true]{color:var(--ink);} .ds-tabs [role=tab]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;} .ds-ind{position:absolute;left:-1px;top:0;width:2px;height:3rem;background:var(--accent);transform:translateY(calc(var(--i)*3rem));transition:transform .4s var(--ease-out);}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Neutral surface pill for topics and skills.",
+      "html": "<ul class=\"ds-tags\"><li>HCI</li><li>Generative AI</li><li>PolicyKit</li></ul>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-tags{display:flex;flex-wrap:wrap;gap:0.4rem;margin:0;padding:0;list-style:none;} .ds-tags li{padding:0.2rem 0.65rem;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--border);color:var(--text);font-size:0.75rem;font-weight:600;line-height:1.5;}"
+    },
+    {
+      "name": "Interest Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Transparent hairline pill used in About.",
+      "html": "<ul class=\"ds-chips\"><li>Computational Social Science</li><li>Community Governance</li></ul>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-chips{display:flex;flex-wrap:wrap;gap:0.5rem;margin:0;padding:0;list-style:none;} .ds-chips li{padding:0.3rem 0.8rem;border:1px solid var(--border);border-radius:999px;color:var(--text);font-size:0.875rem;line-height:1.5;}"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "Result-led surface card; lifts with a soft shadow on hover.",
+      "html": "<article class=\"ds-card\"><p class=\"ds-res\"><span class=\"ds-result\">1st Place</span><span class=\"ds-when\">Nov 2025</span></p><h3>AIKUThon: Video Summarization</h3><p class=\"ds-fig\">ρ 0.200 → 0.214</p><p class=\"ds-desc\">Predicted frame-level importance scores for long-form video summarization.</p></article>",
+      "css": ":host{--bg:#ffffff;--surface:#f7f8fa;--ink:#111827;--text:#374151;--muted:#6b7280;--border:#e5e7eb;--border-strong:#d1d5db;--accent:#2563eb;--accent-ink:#1d4ed8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;} .ds-card{display:flex;flex-direction:column;max-width:26rem;padding:1.75rem;border:1px solid var(--border);border-radius:14px;background:var(--surface);color:var(--text);transition:transform .35s var(--ease-out),box-shadow .35s var(--ease-out),border-color .2s ease;} .ds-card:hover{transform:translateY(-4px);box-shadow:0 10px 30px -12px rgba(17,24,39,0.18),0 2px 6px -2px rgba(17,24,39,0.06);border-color:var(--border-strong);} .ds-res{display:flex;justify-content:space-between;margin:0 0 1rem;font-size:0.875rem;} .ds-result{color:var(--accent-ink);font-weight:700;} .ds-when{color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums;} .ds-card h3{margin:0;color:var(--ink);font-size:1.1875rem;line-height:1.35;letter-spacing:-0.02em;} .ds-fig{margin:0.4rem 0 0;color:var(--ink);font-size:0.875rem;font-weight:600;font-variant-numeric:tabular-nums;} .ds-desc{margin:0.85rem 0 0;font-size:0.9375rem;line-height:1.7;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Front Page",
+    "overview": "A personal homepage in the category's canonical shape, finished carefully: the name owns the first screen, then the work arrives in plain sections on a white page. Everything is ink and cool gray; a single blue appears only where something has been achieved or can be acted on. The system is calm, legible in English and Korean alike, and equally finished in light and dark.\n\nDensity is low and rhythmic. One content column (960px) carries the page; a fixed top bar and, on wide screens, a left social rail frame it without competing. Depth is almost absent at rest: hairline borders and one faint tinted surface separate things, and a soft shadow appears only as a response to hover.",
+    "keyCharacteristics": [
+      "White paper, near-black ink, cool grays; one blue held in reserve.",
+      "Pretendard for both languages, one family across every role, tabular figures for dates and metrics.",
+      "Full-height front page with the name at display size.",
+      "Hairlines and pills; 14px cards, no shadows at rest.",
+      "Motion is short and decelerating (one expo-out curve), and collapses under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Earned Blue Rule",
+        "body": "Blue marks results, the active tab indicator, focus, and hover on links and buttons. Nothing else is blue at rest: not headings, not tags, not section rules.",
+        "section": "colors"
+      },
+      {
+        "name": "The Parallel Night Rule",
+        "body": "Every light token has a hand-picked dark twin; dark mode swaps the set via `data-theme=\"dark\"`, never by filter or inversion.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Pretendard for every role in both languages; no second display face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Figures Line Up Rule",
+        "body": "Dates, metrics and result figures use tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lift On Response Rule",
+        "body": "Nothing casts a shadow at rest; a shadow answers a pointer or an open panel.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep blue for results, the active tab indicator, focus, and link/button hover.",
+      "**Do** use Pretendard for both languages and tabular numerals for dates and metrics.",
+      "**Do** separate with 1px hairlines and the Surface tint; reserve the Lift shadow for hover and open panels.",
+      "**Do** use pills (999px) for buttons, switches and chips, 14px for cards, 50% for icon buttons.",
+      "**Do** use the shared expo-out curve (`cubic-bezier(0.16, 1, 0.3, 1)`) for movement, and honor reduced motion.",
+      "**Do** give every light token its dark twin."
+    ],
+    "donts": [
+      "**Don't** color tags, headings or section rules blue.",
+      "**Don't** put shadows on cards at rest.",
+      "**Don't** number section headings or put an eyebrow label above them.",
+      "**Don't** add a second typeface for display.",
+      "**Don't** hide the language switch behind the mobile menu."
+    ]
+  }
+}

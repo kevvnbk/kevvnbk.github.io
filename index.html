@@ -9,66 +9,118 @@
       content="Minyoung (Kevin) Baek: Korea University undergraduate researching how AI and online platforms shape public discourse, and how communities can govern the systems they use."
     />
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Apply saved theme and language before first paint to avoid a flash.
+      (function () {
+        var d = document.documentElement, t = null, l = null;
+        try { t = localStorage.getItem("theme"); l = localStorage.getItem("lang"); } catch (e) {}
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        if (!l) l = (navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+        d.setAttribute("data-theme", t);
+        if (l === "ko") {
+          d.classList.add("lang-pending");
+          // Never leave the page hidden if a script fails to load.
+          setTimeout(function () { d.classList.remove("lang-pending"); }, 1500);
+        }
+      })();
+    </script>
   </head>
   <body>
-    <header class="site-header">
-      <a class="logo" href="#home" data-i18n="logo">Minyoung (Kevin) Baek</a>
-      <button
-        class="nav-toggle"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-      >
-        ☰
-      </button>
-      <nav class="site-nav" id="site-nav">
-        <a href="#about" data-i18n="nav.about">About</a>
-        <a href="#research" data-i18n="nav.research">Research</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#education" data-i18n="nav.education">Education</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-        <button class="lang-toggle" type="button" lang="ko">한국어</button>
-        <button class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+    <a class="skip-link" href="#content" data-i18n="skip">Skip to content</a>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <a class="brand" href="#top" data-i18n="brand">Minyoung Baek</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Sections" data-i18n-aria="nav.label">
+        <ul class="nav-links">
+          <li data-section="about"><a href="#about" data-i18n="nav.about">About</a></li>
+          <li data-section="research"><a href="#research" data-i18n="nav.research">Research</a></li>
+          <li data-section="projects"><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li data-section="skills"><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li data-section="education"><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li data-section="contact"><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-outline nav-resume" href="assets/docs/Minyoung_Baek_Resume.pdf" target="_blank" rel="noopener" data-i18n="resume">Résumé</a>
       </nav>
+
+      <div class="topbar-controls">
+        <div class="lang-switch" role="group" aria-label="Language / 언어" data-active="en">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="ko" aria-pressed="false" lang="ko">한국어</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" aria-label="Switch color theme" data-i18n-aria="theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-i18n-aria="menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
     </header>
 
-    <main>
-      <!-- HERO -->
-      <section id="home" class="hero">
-        <p class="eyebrow" data-i18n="hero.eyebrow">Hello, I'm</p>
-        <h1 data-i18n="hero.name">Minyoung (Kevin) Baek</h1>
-        <p class="tagline" data-i18n="hero.tagline">
-          Undergraduate at Korea University studying how AI and online platforms
-          shape what people believe and trust, and how communities can
-          collectively govern the systems that mediate their lives.
+    <!-- SOCIAL RAIL (wide screens) -->
+    <ul class="social-rail" aria-label="Elsewhere">
+      <li>
+        <a href="https://github.com/kevvnbk" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+            <path d="M9 18c-4.51 2-5-2-7-2" />
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/minyoung-baek" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a href="mailto:kevinbaek01@gmail.com" aria-label="Email" data-i18n-aria="social.email">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+    <main id="content">
+      <!-- FRONT PAGE -->
+      <section class="hero" id="top" aria-labelledby="hero-name">
+        <h1 class="hero-name" id="hero-name" data-i18n="name">Minyoung (Kevin) Baek</h1>
+        <p class="hero-line" data-i18n="hero.line">I study how AI shapes what people believe.</p>
+        <p class="hero-text" data-i18n="hero.text">
+          Undergraduate researcher at Korea University and the University of
+          Washington's Social Futures Lab, working on how AI and online
+          platforms shape public discourse and trust, and how communities can
+          govern the systems they use.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#research" data-i18n="hero.cta"
-            >View my research</a
-          >
-          <a
-            class="btn"
-            href="assets/docs/Minyoung_Baek_Resume.pdf"
-            target="_blank"
-            rel="noopener"
-            data-i18n="hero.resume"
-            >Resume</a
-          >
+          <a class="btn btn-primary" href="#research" data-href-ko="#projects" data-i18n="hero.cta">See my research</a>
+          <a class="btn btn-outline" href="assets/docs/Minyoung_Baek_Resume.pdf" target="_blank" rel="noopener" data-i18n="resume">Résumé</a>
         </div>
       </section>
 
       <!-- ABOUT -->
-      <section id="about" class="section">
-        <h2 data-i18n="about.title">About</h2>
+      <section id="about" class="section" aria-labelledby="about-title">
+        <h2 class="section-title" id="about-title" data-i18n="about.title">About</h2>
         <div class="about-grid">
-          <img
-            class="avatar"
-            src="assets/images/profile_photo.png"
-            alt="Photo of Minyoung (Kevin) Baek"
-            data-i18n-alt="about.photoAlt"
-            onerror="this.style.display = 'none'"
-          />
-          <div>
+          <div class="prose">
             <p data-i18n="about.p1">
               I'm a double major in Business Administration and Computer Science
               at Korea University (GPA 4.25/4.5). I'm currently a research
@@ -87,78 +139,55 @@
               evidence into policy research on misinformation, polarization, and
               responsible AI adoption.
             </p>
-            <h3 data-i18n="about.interests">Research Interests</h3>
-            <ul class="skills">
+            <h3 class="subhead" data-i18n="about.interests">Research interests</h3>
+            <ul class="chips">
               <li data-i18n="about.i1">Computational Social Science</li>
               <li data-i18n="about.i2">AI &amp; Public Discourse</li>
               <li data-i18n="about.i3">Framing &amp; Polarization</li>
               <li data-i18n="about.i4">Community Governance</li>
               <li data-i18n="about.i5">Trustworthy LLMs</li>
             </ul>
-            <!-- <div class="skill-groups">
-              <div>
-                <h3>Languages</h3>
-                <ul class="skills">
-                  <li>Python</li>
-                  <li>C/C++</li>
-                  <li>TypeScript</li>
-                </ul>
-              </div>
-              <div>
-                <h3>Frameworks</h3>
-                <ul class="skills">
-                  <li>PyTorch</li>
-                  <li>TensorFlow</li>
-                  <li>Hugging Face</li>
-                  <li>DeepSpeed</li>
-                </ul>
-              </div>
-              <div>
-                <h3>Libraries</h3>
-                <ul class="skills">
-                  <li>vLLM</li>
-                  <li>FAISS</li>
-                  <li>scikit-learn</li>
-                  <li>OpenCV</li>
-                  <li>pandas</li>
-                  <li>NumPy</li>
-                  <li>Matplotlib</li>
-                </ul>
-              </div>
-              <div>
-                <h3>Tools</h3>
-                <ul class="skills">
-                  <li>Git</li>
-                  <li>Docker</li>
-                  <li>Weights &amp; Biases</li>
-                  <li>AWS</li>
-                  <li>GCP</li>
-                </ul>
-              </div>
-            </div> -->
           </div>
+          <figure class="portrait">
+            <img
+              src="assets/images/profile_photo.png"
+              alt="Photo of Minyoung (Kevin) Baek"
+              data-i18n-alt="photoAlt"
+              width="300"
+              height="375"
+              loading="lazy"
+            />
+          </figure>
         </div>
       </section>
 
       <!-- RESEARCH -->
-      <section id="research" class="section">
-        <h2 data-i18n="research.title">Research Experience</h2>
-        <ol class="timeline">
-          <li>
-            <span class="when" data-i18n="r1.when"
-              >May 2026 – Present · Seattle, WA</span
-            >
+      <section id="research" class="section" aria-labelledby="research-title">
+        <h2 class="section-title" id="research-title" data-i18n="research.title">Research experience</h2>
+        <div class="tabs" style="--i: 0">
+          <div class="tab-list" role="tablist" aria-labelledby="research-title">
+            <button type="button" role="tab" id="tab-sfl" aria-selected="true" aria-controls="panel-sfl" data-i18n="r1.tab">UW Social Futures Lab</button>
+            <button type="button" role="tab" id="tab-tail" aria-selected="false" aria-controls="panel-tail" tabindex="-1" data-i18n="r2.tab">Korea University TAIL</button>
+            <span class="tab-indicator" aria-hidden="true"></span>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-sfl" aria-labelledby="tab-sfl" tabindex="0">
             <h3 data-i18n="r1.title">Supporting Community Governance Design</h3>
             <p class="where" data-i18n="r1.where">
               Undergraduate Research Assistant · Social Futures Lab, University
               of Washington
+            </p>
+            <p class="meta">
+              <span data-i18n="r1.when">May 2026 – Present</span>
+              <span aria-hidden="true">·</span>
+              <span data-i18n="r1.place">Seattle, WA</span>
             </p>
             <p data-i18n="r1.desc">
               Building a system that helps online communities explore governance
               choices, compare alternatives, and check whether a proposed policy
               reflects their intentions.
             </p>
-            <ul>
+            <ul class="points">
               <li data-i18n="r1.b1">
                 Designed a generative UI authoring agent that guides non-expert
                 users through writing community governance policies, the first
@@ -167,27 +196,33 @@
               <li data-i18n="r1.b2">
                 Built an integration layer that runs community-authored policies
                 through PolicyKit as live, platform-agnostic community bots, and
-                designed an event-driven runtime that fixes state-persistence
-                and concurrency bugs in policy execution.
+                designed an event-driven runtime that fixes state-persistence and
+                concurrency bugs in policy execution.
               </li>
             </ul>
-          </li>
-          <li>
-            <span class="when" data-i18n="r2.when"
-              >Jan 2025 – Feb 2026 · Seoul, South Korea</span
-            >
-            <h3 data-i18n="r2.title">
-              Calibrating LLM Reliance on Retrieved Information
-            </h3>
+            <ul class="tags" aria-label="Topics">
+              <li>HCI</li><li>Generative AI</li><li>PolicyKit</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-tail" aria-labelledby="tab-tail" tabindex="0" hidden>
+            <h3 data-i18n="r2.title">Calibrating LLM Reliance on Retrieved Information</h3>
             <p class="where" data-i18n="r2.where">
               Undergraduate Research Assistant · Trustworthy AI Lab (TAIL),
               Korea University
+            </p>
+            <p class="meta">
+              <span data-i18n="r2.when">Jan 2025 – Feb 2026</span>
+              <span aria-hidden="true">·</span>
+              <span data-i18n="r2.place">Seoul, South Korea</span>
+              <span aria-hidden="true">·</span>
+              <span class="result" data-i18n="r2.result">+4%p accuracy</span>
             </p>
             <p data-i18n="r2.desc">
               Investigated when a large language model should rely on retrieved
               information rather than its internal knowledge.
             </p>
-            <ul>
+            <ul class="points">
               <li data-i18n="r2.b1">
                 Proposed a steering-vector mechanism that uses confidence scores
                 to guide the model toward retrieved context or internal
@@ -203,18 +238,21 @@
                 fine-tuning for RAG for benchmarking and method development.
               </li>
             </ul>
-          </li>
-        </ol>
+            <ul class="tags" aria-label="Topics">
+              <li>RAG</li><li>LLM</li><li>Steering Vectors</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <!-- PROJECTS -->
-      <section id="projects" class="section">
-        <h2 data-i18n="projects.title">Projects</h2>
-        <div class="cards">
-          <article class="card">
-            <p class="card-meta">
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 class="section-title" id="projects-title" data-i18n="projects.title">Projects</h2>
+        <ul class="project-grid">
+          <li class="project">
+            <p class="project-result">
+              <span class="result" data-i18n="p.aiku.award">1st Place</span>
               <span class="when" data-i18n="p.aiku.when">Nov 2025</span>
-              <span class="award" data-i18n="p.aiku.award">1st Place</span>
             </p>
             <h3 data-i18n="p.aiku.title">AIKUThon: Video Summarization</h3>
             <p data-i18n="p.aiku.desc">
@@ -224,21 +262,16 @@
               hard-negative rank losses, K-fold ensembling, and diffusion-based
               summarization modeling.
             </p>
-            <p class="tags">
-              <span>Vision Transformers</span><span>Diffusion Models</span>
-            </p>
-          </article>
-
-          <article class="card">
-            <p class="card-meta">
+            <ul class="tags" aria-label="Topics">
+              <li>Vision Transformers</li><li>Diffusion Models</li>
+            </ul>
+          </li>
+          <li class="project">
+            <p class="project-result">
+              <span class="result" data-i18n="p.samsung.award">Top 5 nationally</span>
               <span class="when" data-i18n="p.samsung.when">Sep 2025</span>
-              <span class="award" data-i18n="p.samsung.award"
-                >Top 5 nationally</span
-              >
             </p>
-            <h3 data-i18n="p.samsung.title">
-              2025 Samsung AI Challenge: SMoE Expert Pruning
-            </h3>
+            <h3 data-i18n="p.samsung.title">2025 Samsung AI Challenge: SMoE Expert Pruning</h3>
             <p data-i18n="p.samsung.desc">
               Proposed expert pruning and merging strategies for sparse
               mixture-of-experts models. Using expert-usage logs collected at
@@ -246,20 +279,16 @@
               per token from 8 to 6, lowering memory and inference cost without
               hurting downstream performance.
             </p>
-            <p class="tags">
-              <span>SMoE</span><span>Expert Pruning</span
-              ><span>Model Merging</span>
-            </p>
-          </article>
-
-          <article class="card">
-            <p class="card-meta">
+            <ul class="tags" aria-label="Topics">
+              <li>SMoE</li><li>Expert Pruning</li><li>Model Merging</li>
+            </ul>
+          </li>
+          <li class="project">
+            <p class="project-result">
+              <span class="result" data-i18n="p.wear.award">Deployed</span>
               <span class="when" data-i18n="p.wear.when">2025</span>
-              <span class="award" data-i18n="p.wear.award">Deployed</span>
             </p>
-            <h3 data-i18n="p.wear.title">
-              WearForecast: Weather-Based Outfit Recommendations
-            </h3>
+            <h3 data-i18n="p.wear.title">WearForecast: Weather-Based Outfit Recommendations</h3>
             <p data-i18n="p.wear.desc">
               A GDG on Campus KU team service that recommends an outfit for the
               day's weather and shows similar outfit photos. I owned the AI
@@ -268,16 +297,14 @@
               matched outfits through similarity search in Supabase, and
               deployed the API with FastAPI and Docker.
             </p>
-            <p class="tags">
-              <span>CLIP</span><span>Gemini API</span><span>FastAPI</span
-              ><span>Supabase</span><span>Docker</span>
-            </p>
-          </article>
-
-          <article class="card">
-            <p class="card-meta">
+            <ul class="tags" aria-label="Topics">
+              <li>CLIP</li><li>Gemini API</li><li>FastAPI</li><li>Supabase</li><li>Docker</li>
+            </ul>
+          </li>
+          <li class="project">
+            <p class="project-result">
+              <span class="result" data-i18n="p.real.award">Grand Prize</span>
               <span class="when" data-i18n="p.real.when">Dec 2024</span>
-              <span class="award" data-i18n="p.real.award">Grand Prize</span>
             </p>
             <h3 data-i18n="p.real.title">RE:ALThon: Pronunciation Feedback</h3>
             <p data-i18n="p.real.desc">
@@ -285,69 +312,110 @@
               returns corrected text along with lip-synced video showing the
               correct pronunciation. Won the GDGoC KU×SKKU×SU hackathon.
             </p>
-            <p class="tags">
-              <span>Wav2Vec</span><span>Wav2Lip</span><span>Gemini API</span>
-            </p>
-          </article>
-        </div>
+            <ul class="tags" aria-label="Topics">
+              <li>Wav2Vec</li><li>Wav2Lip</li><li>Gemini API</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <h2 class="section-title" id="skills-title" data-i18n="skills.title">Skills</h2>
+        <dl class="skills">
+          <div>
+            <dt data-i18n="skills.prog">Programming</dt>
+            <dd><ul class="tags"><li>Python</li><li>JavaScript</li><li>C/C++</li><li>SQL</li></ul></dd>
+          </div>
+          <div>
+            <dt data-i18n="skills.fw">Frameworks &amp; libraries</dt>
+            <dd><ul class="tags"><li>PyTorch</li><li>Hugging Face</li><li>LangChain</li><li>FAISS</li><li>Django</li></ul></dd>
+          </div>
+          <div>
+            <dt data-i18n="skills.tools">Tools</dt>
+            <dd><ul class="tags"><li>Git</li><li>Docker</li><li>Weights &amp; Biases</li><li>AWS</li><li>GCP</li></ul></dd>
+          </div>
+          <div>
+            <dt data-i18n="skills.lang">Languages</dt>
+            <dd data-i18n="skills.langList">Korean (native), English (bilingual), Chinese (proficient)</dd>
+          </div>
+        </dl>
       </section>
 
       <!-- EDUCATION -->
-      <section id="education" class="section">
-        <h2 data-i18n="education.title">Education</h2>
-        <ol class="timeline">
-          <li>
-            <span class="when" data-i18n="e1.when"
-              >Mar 2020 – Feb 2027 (Expected) · Seoul, South Korea</span
-            >
-            <h3 data-i18n="e1.title">
-              B.B.A. Business Administration; B.S. Computer Science
-            </h3>
-            <p class="where" data-i18n="e1.where">Korea University</p>
-            <p data-i18n="e1.desc">
-              GPA 4.25/4.5. Dean's Award for a 4.5/4.5 GPA in Fall 2021.
-            </p>
+      <section id="education" class="section" aria-labelledby="education-title">
+        <h2 class="section-title" id="education-title" data-i18n="education.title">Education</h2>
+        <ol class="entries">
+          <li class="entry">
+            <div class="entry-meta">
+              <span class="when" data-i18n="e1.when">Mar 2020 – Feb 2027</span>
+              <span data-i18n="e1.place">Expected · Seoul</span>
+            </div>
+            <div class="entry-body">
+              <h3 data-i18n="e1.title">B.B.A. Business Administration; B.S. Computer Science</h3>
+              <p class="where" data-i18n="e1.where">Korea University</p>
+              <p data-i18n="e1.desc">GPA 4.25/4.5. Dean's Award for a 4.5/4.5 GPA in Fall 2021.</p>
+            </div>
           </li>
-          <li>
-            <span class="when" data-i18n="e2.when"
-              >Mar 2026 – Jun 2026 · Seattle, WA</span
-            >
-            <h3 data-i18n="e2.title">Exchange Student (Spring Quarter)</h3>
-            <p class="where" data-i18n="e2.where">University of Washington</p>
-            <p data-i18n="e2.desc">
-              Funded by the Korea-U.S. Student Exchange Program High-Tech
-              Industry Scholarship ($9,000 from the South Korean government).
-              Coursework in political science on misinformation and
-              polarization, including a paper arguing that methodological
-              uncertainty in the minimum wage debate leaves room for motivated
-              reasoning.
-            </p>
+          <li class="entry">
+            <div class="entry-meta">
+              <span class="when" data-i18n="e2.when">Mar 2026 – Jun 2026</span>
+              <span data-i18n="e2.place">Seattle, WA</span>
+            </div>
+            <div class="entry-body">
+              <h3 data-i18n="e2.title">Exchange Student (Spring Quarter)</h3>
+              <p class="where" data-i18n="e2.where">University of Washington</p>
+              <p data-i18n="e2.desc">
+                Funded by the Korea-U.S. Student Exchange Program High-Tech
+                Industry Scholarship ($9,000 from the South Korean government).
+                Coursework in political science on misinformation and
+                polarization, including a paper arguing that methodological
+                uncertainty in the minimum wage debate leaves room for motivated
+                reasoning.
+              </p>
+            </div>
           </li>
         </ol>
       </section>
 
       <!-- CONTACT -->
-      <section id="contact" class="section">
-        <h2 data-i18n="contact.title">Contact</h2>
-        <p data-i18n="contact.intro">
-          Interested in working together or just want to say hi? Reach out:
+      <section id="contact" class="section contact" aria-labelledby="contact-title">
+        <h2 class="contact-title" id="contact-title" data-i18n="contact.title">Get in touch</h2>
+        <p class="contact-lead" data-i18n="contact.intro">
+          Interested in working together or just want to say hi? Reach out.
         </p>
         <ul class="contact-list">
           <li>
-            <a href="mailto:kevinbaek01@gmail.com">kevinbaek01@gmail.com</a>
+            <a href="mailto:kevinbaek01@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+              <span class="contact-label" data-i18n="contact.email">Email</span>
+              <span class="contact-value">kevinbaek01@gmail.com</span>
+              <svg class="icon contact-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
           </li>
           <li>
-            <a href="https://github.com/kevvnbk" target="_blank" rel="noopener"
-              >GitHub</a
-            >
+            <a href="https://github.com/kevvnbk" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/kevvnbk</span>
+              <svg class="icon contact-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
           </li>
           <li>
-            <a
-              href="https://www.linkedin.com/in/minyoung-baek"
-              target="_blank"
-              rel="noopener"
-              >LinkedIn</a
-            >
+            <a href="https://www.linkedin.com/in/minyoung-baek" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">in/minyoung-baek</span>
+              <svg class="icon contact-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="assets/docs/Minyoung_Baek_Resume.pdf" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4M16 13H8m8 4H8m2-8H8" /></svg>
+              <span class="contact-label" data-i18n="resume">Résumé</span>
+              <span class="contact-value" data-i18n="contact.pdf">PDF</span>
+              <svg class="icon contact-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
           </li>
         </ul>
       </section>
