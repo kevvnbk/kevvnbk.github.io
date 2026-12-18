@@ -29,7 +29,7 @@ typography:
     letterSpacing: "-0.04em"
   display-statement:
     fontFamily: "Pretendard Variable, Pretendard, sans-serif"
-    fontSize: "clamp(1.75rem, 5vw, 3.25rem)"
+    fontSize: "clamp(1.25rem, 2.4vw, 1.625rem)"
     fontWeight: 700
     lineHeight: 1.12
     letterSpacing: "-0.035em"
@@ -222,11 +222,11 @@ A neutral ink-and-gray palette with one restrained blue; dark mode is a full par
 
 ### Hierarchy
 - **Display** (700, clamp(2.25rem, 6vw, 4rem), 1.02, -0.04em; -0.03em in Korean): the name on the front page only.
-- **Display Statement** (700, clamp(1.75rem, 5vw, 3.25rem), 1.12, muted): the one statement line beneath the name.
+- **Hero Sub** (600, clamp(1.25rem, 2.4vw, 1.625rem), 1.4, ink): the one statement line beneath the name, and the Korean 입니다 suffix (in muted). The front page holds exactly three levels (display name, hero sub, muted lead) in two tones (ink, muted).
 - **Headline Close** (700, clamp(2.25rem, 6vw, 3.5rem), 1.1): the contact close title.
 - **Headline** (700, clamp(1.625rem, 3.4vw, 2rem), 1.2): section titles, followed by a hairline rule.
 - **Title** (700; 1.25rem research panel, 1.1875rem project card, 1.125rem education entry; 1.35–1.4): entry headings, balanced wrapping.
-- **Lead** (400, 1.125rem front-page paragraph; 1.0625rem contact lead; 1.7): introductory paragraphs, max 36rem / 30rem.
+- **Lead** (400, 1.0625rem, muted on the front page; 1.0625rem contact lead; 1.75): introductory paragraphs, max 36rem / 30rem.
 - **Body** (400, 1rem, 1.7): prose, max 38rem; 0.9375rem for card descriptions, buttons, subheads, skill labels, footer email.
 - **Label** (500–600, 0.875rem): nav links, tabs, metadata, chips, result rows.
 - **Caption** (600, 0.8125rem): language switch options and footer.
@@ -284,7 +284,7 @@ A two-option segmented control (EN | 한국어), both options always visible: a 
 - **Border:** 1px Hairline.
 - **Internal Padding:** 1.75rem.
 - **Anatomy:** result row first (blue result left, muted date right), title, description, tags pinned to the bottom, then an optional link row (hairline above, muted GitHub icon link that turns blue on hover). A link with an empty href is a slot and is hidden; the row hides when every link in it is empty.
-- **Korean name suffix:** on the Korean front page the name is followed by 입니다 at 0.5em, weight 500, muted colour, so the name keeps the emphasis.
+- **Korean name suffix:** on the Korean front page the name is followed by 입니다 at the Hero Sub size, weight 600, muted colour, so the name keeps the emphasis.
 
 ### Navigation
 - **Desktop (≥900px):** inline Muted 0.875rem/500 links turning Ink on hover, then an outline Résumé button.

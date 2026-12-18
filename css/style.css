@@ -310,42 +310,49 @@ main {
   justify-content: center;
   padding: calc(var(--bar-h) + 2rem) 0 4rem;
 }
+.hero {
+  --hero-sub: clamp(1.25rem, 2.4vw, 1.625rem);
+}
 .hero-name {
   font-size: clamp(2.25rem, 6vw, 4rem);
-  line-height: 1.02;
+  line-height: 1.05;
   letter-spacing: -0.04em;
   text-wrap: balance;
 }
 .hero-name:lang(ko) { letter-spacing: -0.03em; }
-/* Korean front page: "입니다" follows the name, quieter so the name leads. */
+/* Korean front page: "입니다" sits at the statement's size in the muted
+   tone, so the name stays the only large element. */
 .hero-name-suffix {
-  margin-left: 0.12em;
+  margin-left: 0.3rem;
   color: var(--muted);
-  font-size: 0.5em;
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-size: var(--hero-sub);
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
+/* Three levels only: display name, one sub line in ink, body in muted. */
 .hero-line {
-  margin-top: 0.75rem;
-  color: var(--muted);
-  font-size: clamp(1.75rem, 5vw, 3.25rem);
-  font-weight: 700;
-  line-height: 1.12;
-  letter-spacing: -0.035em;
+  margin-top: 1.25rem;
+  max-width: 40rem;
+  color: var(--ink);
+  font-size: var(--hero-sub);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 .hero-text {
-  margin-top: 1.75rem;
+  margin-top: 0.75rem;
   max-width: 36rem;
-  font-size: 1.125rem;
-  line-height: 1.7;
+  color: var(--muted);
+  font-size: 1.0625rem;
+  line-height: 1.75;
   text-wrap: pretty;
 }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 2.5rem;
+  margin-top: 2.25rem;
 }
 
 /* Sections */
