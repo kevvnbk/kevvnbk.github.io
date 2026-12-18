@@ -283,7 +283,8 @@ A two-option segmented control (EN | 한국어), both options always visible: a 
 - **Shadow Strategy:** Lift on hover only (pointer devices), with a 4px rise and Hairline Strong border.
 - **Border:** 1px Hairline.
 - **Internal Padding:** 1.75rem.
-- **Anatomy:** result row first (blue result left, muted date right), title, description, tags pinned to the bottom.
+- **Anatomy:** result row first (blue result left, muted date right), title, description, tags pinned to the bottom, then an optional link row (hairline above, muted GitHub icon link that turns blue on hover). A link with an empty href is a slot and is hidden; the row hides when every link in it is empty.
+- **Korean name suffix:** on the Korean front page the name is followed by 입니다 at 0.5em, weight 500, muted colour, so the name keeps the emphasis.
 
 ### Navigation
 - **Desktop (≥900px):** inline Muted 0.875rem/500 links turning Ink on hover, then an outline Résumé button.

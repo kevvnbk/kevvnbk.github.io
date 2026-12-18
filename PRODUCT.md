@@ -47,7 +47,7 @@ A researcher who is also a strong ML engineer: social-science questions (framing
 
 ## Product Principles
 
-1. The research agenda leads in English; the technical proof leads in Korean. Both languages carry the same facts.
+1. Both languages use the same section order (About, Research, Projects, Skills, Education, Contact) and carry the same facts; the Korean copy leans toward technical and applied framing.
 2. Every claim is concrete and measurable; no vague self-description.
 3. A skimming reader should get who he is, what he studies, and how to reach him within one screen.
 4. Bilingual parity: Korean is a first-class version, not an afterthought.

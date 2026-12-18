@@ -317,6 +317,14 @@ main {
   text-wrap: balance;
 }
 .hero-name:lang(ko) { letter-spacing: -0.03em; }
+/* Korean front page: "입니다" follows the name, quieter so the name leads. */
+.hero-name-suffix {
+  margin-left: 0.12em;
+  color: var(--muted);
+  font-size: 0.5em;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
 .hero-line {
   margin-top: 0.75rem;
   color: var(--muted);
@@ -484,18 +492,6 @@ main {
 .tab-panel > p:not(.where):not(.meta) { max-width: 38rem; text-wrap: pretty; }
 .tab-panel:focus-visible { outline-offset: 8px; }
 
-.points { margin-top: 1rem; max-width: 38rem; }
-.points li { position: relative; padding-left: 1.25rem; margin-top: 0.55rem; }
-.points li::before {
-  content: "";
-  position: absolute;
-  left: 0.1rem;
-  top: 0.8em;
-  width: 6px;
-  height: 1.5px;
-  border-radius: 999px;
-  background: var(--muted);
-}
 
 /* Projects */
 .project-grid { display: grid; gap: 1rem; }
@@ -539,6 +535,20 @@ main {
   text-wrap: pretty;
 }
 .project .tags { margin-top: auto; padding-top: 1.25rem; }
+.project-links { display: flex; gap: 1rem; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+/* An empty href is a slot waiting for a URL: keep it off the page. */
+.project-link[href=""] { display: none; }
+.project-links:not(:has(a:not([href=""])))  { display: none; }
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.project-link .icon { width: 16px; height: 16px; }
+.project-link:hover { color: var(--accent); }
 
 /* Skills */
 .skills { display: grid; gap: 1.5rem; }

@@ -17,16 +17,6 @@ const ariaEls = document.querySelectorAll("[data-i18n-aria]");
 const hrefEls = document.querySelectorAll("[data-href-ko]");
 const langSwitch = document.querySelector(".lang-switch");
 const langButtons = langSwitch.querySelectorAll("button[data-lang]");
-const main = document.getElementById("content");
-const navList = document.querySelector(".nav-links");
-
-// English readers meet the research first; Korean readers (mostly employers)
-// meet the technical work first. The DOM is reordered so reading and tab
-// order match what is shown.
-const SECTION_ORDER = {
-  en: ["about", "research", "projects", "skills", "education", "contact"],
-  ko: ["about", "projects", "skills", "research", "education", "contact"],
-};
 
 const EN = {
   "meta.title": document.title,
@@ -36,13 +26,6 @@ i18nEls.forEach((el) => (EN[el.dataset.i18n] = el.innerHTML));
 altEls.forEach((el) => (EN[el.dataset.i18nAlt] = el.alt));
 ariaEls.forEach((el) => (EN[el.dataset.i18nAria] = el.getAttribute("aria-label")));
 hrefEls.forEach((el) => (el.dataset.hrefEn = el.getAttribute("href")));
-
-function orderSections(lang) {
-  SECTION_ORDER[lang].forEach((id) => {
-    main.appendChild(document.getElementById(id));
-    navList.appendChild(navList.querySelector(`[data-section="${id}"]`));
-  });
-}
 
 function applyLang(lang) {
   const t = (key) => (lang === "ko" ? KO[key] ?? EN[key] : EN[key]);
@@ -55,7 +38,6 @@ function applyLang(lang) {
   hrefEls.forEach((el) =>
     el.setAttribute("href", lang === "ko" ? el.dataset.hrefKo : el.dataset.hrefEn)
   );
-  orderSections(lang);
   setYear();
 
   langSwitch.dataset.active = lang;
